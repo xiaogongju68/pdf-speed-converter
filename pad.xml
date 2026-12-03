@@ -18,7 +18,7 @@
     <Program_Language>Chinese</Program_Language>
     <Program_Change_Info>Local PDF conversion, merging and compression on Windows. Free trial processes the first 3 pages of each file.</Program_Change_Info>
     <Program_Category_Class>Business</Program_Category_Class>
-    <Program_Specific_Category>Business::Office Suites &amp; Tools</Program_Specific_Category>
+    <Program_Specific_Category>Office Suites &amp; Tools</Program_Specific_Category>
     <Program_Categories>Business::Office Suites &amp; Tools</Program_Categories>
     <File_Info>
       <File_Version>1.0.0</File_Version>
@@ -64,19 +64,16 @@
     <Company_Name>Xiaogongju68</Company_Name>
     <Address_1></Address_1>
     <Address_2></Address_2>
-    <City>Zhuhai</City>
     <City_Town>Zhuhai</City_Town>
     <State_Province></State_Province>
     <Zip_Postal_Code></Zip_Postal_Code>
     <Country>China</Country>
     <Company_WebSite_URL>https://github.com/xiaogongju68</Company_WebSite_URL>
-    <Contact_Info>
-      <Contact_First_Name>Xiaogongju</Contact_First_Name>
-      <Contact_Last_Name>68</Contact_Last_Name>
-      <Contact_Email>szh7413@163.com</Contact_Email>
-    </Contact_Info>
-    <General_Email>szh7413@163.com</General_Email>
-    <Support_Email>szh7413@163.com</Support_Email>
+    <Contact_First_Name>Xiaogongju</Contact_First_Name>
+    <Contact_Last_Name>68</Contact_Last_Name>
+    <Contact_Email>szh7413@163.com</Contact_Email>
     <Sales_Email>szh7413@163.com</Sales_Email>
+    <Support_Email>szh7413@163.com</Support_Email>
+    <General_Email>szh7413@163.com</General_Email>
   </Author_Info>
 </XML_DIZ_INFO>
