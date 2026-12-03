@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <Master_PAD_URL>https://raw.githubusercontent.com/xiaogongju68/pdf-speed-converter/main/pad-download-dk.xml</Master_PAD_URL>
+  <Author_Info>
+    <Author_First_Name>Xiao</Author_First_Name>
+    <Author_Last_Name>Gongju</Author_Last_Name>
+    <Author_Email>szh7413@163.com</Author_Email>
+    <Company_Name>Xiaogongju68</Company_Name>
+    <City_Town>Zhuhai</City_Town>
+    <Country>China</Country>
+    <Company_WebSite_URL>https://github.com/xiaogongju68</Company_WebSite_URL>
+    <Contact_First_Name>Xiao</Contact_First_Name>
+    <Contact_Last_Name>Gongju</Contact_Last_Name>
+    <Contact_Email>szh7413@163.com</Contact_Email>
+    <Sales_Email>szh7413@163.com</Sales_Email>
+    <Support_Email>szh7413@163.com</Support_Email>
+    <General_Email>szh7413@163.com</General_Email>
+  </Author_Info>
+  <Program_Info>
+    <Program_Name>PDF Speed Converter</Program_Name>
+    <Program_Version>1.0.0</Program_Version>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>03</Program_Release_Day>
+    <Program_Cost_Dollars>10.21</Program_Cost_Dollars>
+    <Program_Cost_Other_Code>CNY</Program_Cost_Other_Code>
+    <Program_Cost_Other>68</Program_Cost_Other>
+    <Program_Type>Shareware</Program_Type>
+    <Program_Release_Status>Minor Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Windows</Program_OS_Support>
+    <Program_Language>Chinese</Program_Language>
+    <Program_Change_Info>Local PDF conversion, merging and compression on Windows. Free trial processes the first 3 pages of each file.</Program_Change_Info>
+    <Program_Category_Class>Office</Program_Category_Class>
+    <Program_Specific_Category>PDF</Program_Specific_Category>
+    <Program_Categories>Office::PDF</Program_Categories>
+    <File_Info>
+      <File_Version>1.0.0</File_Version>
+      <File_Size_Bytes>185913367</File_Size_Bytes>
+      <File_Size_KB>181556.02</File_Size_KB>
+      <File_Size_K>181556</File_Size_K>
+      <File_Size_MB>177.30</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>pdf converter, pdf merge, pdf compress, local pdf tool, windows pdf</Keywords>
+      <Char_Desc_45>Local PDF converter, merger and compressor.</Char_Desc_45>
+      <Char_Desc_80>Convert, merge and compress PDFs on your own PC. Files are never uploaded.</Char_Desc_80>
+      <Char_Desc_250>Convert, merge and compress PDFs locally on your Windows PC. Files are never uploaded. Free trial processes the first 3 pages of each file. One-time purchase: CNY 68 permanent, CNY 10 for 24 hours.</Char_Desc_250>
+      <Char_Desc_450>PDF Speed Converter handles everyday PDF work on your own Windows PC: convert, merge, compress and more, with all processing done locally and no file uploads. The free trial processes the first 3 pages of each file so you can check the result before paying. Permanent edition CNY 68 one-time; 24-hour edition CNY 10. Password removal works only for passwords you already know. Chinese interface.</Char_Desc_450>
+      <Char_Desc_2000>PDF Speed Converter handles everyday PDF work on your own Windows PC: convert, merge, compress and more, with all processing done locally and no file uploads. Try it free first: the trial processes the first 3 pages of each file so you can check the result before paying. The permanent edition is a one-time purchase (CNY 68); a 24-hour edition is CNY 10. Password removal works only for passwords you already know; it does not crack unknown passwords. Word-to-PDF conversion requires Microsoft Word, WPS or LibreOffice installed. The interface is in Chinese. Purchase is via the Taobao listing with activation by machine code after purchase. This is a virtual good: use the free trial first, as purchases are not refundable.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://github.com/xiaogongju68/pdf-speed-converter</Application_Info_URL>
+      <Application_Order_URL>https://item.taobao.com/item.htm?id=1101739287333</Application_Order_URL>
+      <Application_Screenshot_URL>https://raw.githubusercontent.com/xiaogongju68/pdf-speed-converter/main/screenshot.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://raw.githubusercontent.com/xiaogongju68/pdf-speed-converter/main/icon.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/xiaogongju68/pdf-speed-converter/main/pad-download-dk.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/xiaogongju68/pdf-speed-converter/releases/download/v1.0.0/PDFTool.exe</Primary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Free trial installer may be redistributed unmodified. The permanent edition is licensed per machine after purchase.</Distribution_Permissions>
+    <EULA>Trial use is free within the stated limits. The permanent edition is licensed for one machine after purchase. Virtual goods are not refundable; please use the free trial first.</EULA>
+  </Permissions>
+</XML_DIZ_INFO>
