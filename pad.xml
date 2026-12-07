@@ -30,6 +30,11 @@
       <Has_Expire_Info>N</Has_Expire_Info>
     </Expire_Info>
   </Program_Info>
+    <Company_Info>
+          <Company_Name>Xiaogongju68</Company_Name>
+          <Company_WebSite>http://xiaogongju68.cn/</Company_WebSite>
+          <Contact_Email>szh7413@163.com</Contact_Email>
+    </Company_Info>
   <Program_Descriptions>
     <English>
       <Keywords>pdf converter, pdf merge, pdf compress, local pdf tool, windows pdf</Keywords>
